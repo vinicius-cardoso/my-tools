@@ -67,3 +67,9 @@ Status: `sent` (no feedback yet) · `✅ adopted` · `👀 tried` · `❌ not fo
 | 2026-11-23 | 4 | dotstate | Desktop & productivity | https://github.com/serkanyersen/dotstate | ❌ not for me | |
 | 2026-11-23 | 5 | Ghostman | Dev & terminal | https://github.com/4yk5/Ghostman | 👀 tried | experimental |
 | 2026-11-23 | 6 | termtastic | Wildcard (hardware/mesh radio) | https://github.com/acelot/termtastic | ❌ not for me | experimental; recorded late (missed save on 11-23 run) |
+| 2026-11-30 | 1 | Ziggity | Dev & terminal | https://github.com/simoarpe/ziggity | sent | |
+| 2026-11-30 | 2 | lazyjournal | Dev & terminal | https://github.com/Lifailon/lazyjournal | sent | |
+| 2026-11-30 | 3 | Entire CLI | AI tooling | https://github.com/entireio/cli | sent | flagged risk: adjacent to disliked agent-dashboard pattern |
+| 2026-11-30 | 4 | Dictee | Desktop & productivity | https://github.com/rcspam/dictee | sent | experimental |
+| 2026-11-30 | 5 | Calcure | Desktop & productivity | https://github.com/anufrievroman/calcure | sent | |
+| 2026-11-30 | 6 | Containarium | Wildcard (self-hosted/AI infra) | https://github.com/FootprintAI/Containarium | sent | |
